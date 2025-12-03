@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+.env
+
+# Machine Learning Models (groß und oft proprietär)
+*.h5
+*.hdf5
+*.pb
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.tflite
+*.keras
+
+# Jupyter Notebooks Checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Training Artifacts
+logs/
+tensorboard/
+checkpoints/
+saved_models/
+*.log
+
+# Audio/Video Files (oft groß oder urheberrechtlich geschützt)
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.flac
+*.ogg
+*.m4a
+
+# Datasets (oft groß oder lizenziert)
+data/
+dataset/
+datasets/
+*.csv
+*.json
+*.parquet
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Terraform (falls du Infrastruktur-Secrets hast)
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.auto.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Umgebungsvariablen und Secrets
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+config.json
+
+# Temporäre Dateien
+*.tmp
+*.temp
+*.bak
+*.cache

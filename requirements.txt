@@ -1,0 +1,28 @@
+# Python Dependencies for Drone Audio Detection
+
+# Core ML & Deep Learning
+tensorflow>=2.14.0,<2.16.0
+torch>=2.0.0
+transformers>=4.30.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+sounddevice>=0.4.6
+audiomentations>=1.4.0
+
+# Scientific Computing
+numpy>=1.24.0,<2.0.0
+scipy>=1.11.0
+
+# Machine Learning Utilities
+scikit-learn>=1.3.0
+
+# Visualization (optional)
+matplotlib>=3.7.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# Environment variables
+python-dotenv>=1.0.0
